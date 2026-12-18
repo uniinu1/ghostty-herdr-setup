@@ -1,0 +1,23 @@
+font-family = D2Coding
+font-size = 14
+
+# Herdr 단축키
+keybind = cmd+d=text:\x02v
+keybind = cmd+shift+d=text:\x02-
+keybind = cmd+shift+n=text:\x02N
+keybind = cmd+j=text:\x02g
+keybind = cmd+alt+arrow_left=text:\x02h
+keybind = cmd+alt+arrow_right=text:\x02l
+keybind = cmd+alt+arrow_up=text:\x02k
+keybind = cmd+alt+arrow_down=text:\x02j
+keybind = cmd+shift+enter=text:\x02z
+
+# 어디서든 터미널 꺼내기
+keybind = global:ctrl+alt+grave_accent=toggle_quick_terminal
+quick-terminal-size = 60%
+
+# 맥 밝기 모드에 맞춘 색상
+theme = Everforest Dark Hard
+minimum-contrast = 1.5
+# 본문 글씨를 흰색에 가깝게 (herdr spaces/agents 색과 동일)
+foreground = #fffbef
